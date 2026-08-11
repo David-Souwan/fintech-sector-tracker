@@ -1,0 +1,25 @@
+﻿Event_Date,Company,Event_Type,Description,Materiality,Source,Quarter
+2024-02-14,PayLoop,Funding,Series D round of 320M USD led by Meridian Growth,High,Reuters,Q1 2024
+2024-03-06,Vaultly,Management,"New CEO appointed, cost reduction programme announced",High,Company filing,Q1 2024
+2024-03-28,NimbusPay,Regulatory,FCA opens review into merchant onboarding controls,High,FCA register,Q1 2024
+2024-04-11,Sterling,Product,Launch of SME current account across 3 UK regions,Medium,Company filing,Q2 2024
+2024-05-22,Kettle,M&A,Acquisition of Harbourline Advisors for 210M USD,High,Bloomberg,Q2 2024
+2024-06-09,OakBridge,Partnership,Distribution agreement with two UK retail banks,Medium,Company filing,Q2 2024
+2024-07-17,Brightfin,Funding,Series B round of 45M USD,Medium,TechCrunch,Q3 2024
+2024-08-03,NimbusPay,Management,"CFO resigns, interim appointment announced",High,Company filing,Q3 2024
+2024-09-19,PayLoop,Product,Cross-border payment rail launched in 6 markets,Medium,Reuters,Q3 2024
+2024-10-08,Halcyon,Product,Mobile app redesign released,Low,Company filing,Q4 2024
+2024-11-14,Vaultly,Operational,"Back office migration completed, headcount down 18 percent",High,Company filing,Q4 2024
+2024-12-02,Kettle,Regulatory,SEC inquiry into revenue recognition of acquired unit,High,SEC filing,Q4 2024
+2025-01-21,Sterling,Financial,"Dividend raised by 6 percent, buyback extended",Medium,Company filing,Q1 2025
+2025-02-13,NimbusPay,Regulatory,FCA imposes 24M USD penalty over onboarding failures,High,FCA register,Q1 2025
+2025-03-05,Brightfin,Partnership,Embedded lending deal with a major UK e-commerce group,High,Company filing,Q1 2025
+2025-04-16,Kettle,Financial,Restatement of Q3 and Q4 2024 revenue,High,SEC filing,Q2 2025
+2025-05-08,OakBridge,Product,Automated underwriting engine deployed group wide,Medium,Company filing,Q2 2025
+2025-06-24,PayLoop,Operational,Two data centre outages reported within one month,Medium,Reuters,Q2 2025
+2025-07-15,Vaultly,Financial,First profitable quarter since listing,High,Company filing,Q3 2025
+2025-08-27,NimbusPay,M&A,"Strategic review launched, sale of US unit considered",High,Bloomberg,Q3 2025
+2025-09-11,Halcyon,Management,Board renews CEO mandate for three years,Low,Company filing,Q3 2025
+2025-10-02,Brightfin,Funding,Series C round of 130M USD,High,TechCrunch,Q4 2025
+2025-11-19,PayLoop,Financial,"Guidance cut, marketing spend flagged as unsustainable",High,Reuters,Q4 2025
+2025-12-09,Sterling,Regulatory,Capital requirement reduced after supervisory review,Medium,Bank of England,Q4 2025
